@@ -75,3 +75,17 @@ We can do the same thing for rushing, receiving, defense or kicking:
 >>> print game.players.kicking()
 [S.Gostkowski, B.Coutu]
 ```
+
+To close out this first section, let's see how we can look at more than a player's name. In order to this, we need something called a loop---which is simply a way to walk through each player in the lists we printed above, and do *something* with each player. For example, we could print each passer's attempts, completions and yards:
+
+```python
+>>> for p in game.players.passing():
+...     print p, p.passing_cmp, p.passing_att, p.passing_yds
+...     
+... 
+B.Hoyer 1 1 22
+T.Brady 23 35 338
+R.Fitzpatrick 29 46 307
+```
+
+Here we use Python's for loop to walk through each player that has a passing statistic. We store each player in the variable `p`. Finally, since we restricted our list of players to players that have passed the ball, we can access passing statistics such as `passing_cmp`, `passing_att` and `passing_yds`---which are properties of the player stored in `p`.
