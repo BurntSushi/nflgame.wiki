@@ -58,11 +58,6 @@ downloaded at [python.org](http://python.org/download/). If you're using
 Windows, you'll want to download either the "Python 2.7.3 Windows Installer" or 
 "Python 2.7.3 Windows X86-64 Installer" file. If you know you have a 64 bit 
 system, choose the second. Otherwise, there is no harm in using the first.
-(Some users have been reporting that this error occurs when installing nflgame 
-with 64-bit versions of Python in Windows: "No Python installation found in the 
-registry." I am unsure of what's causing that&mdash;assuming they have a 64-bit 
-CPU&mdash;but uninstalling the 64-bit Python and installing the "Python 2.7.3 
-Windows Installer" seems to fix it.)
 
 (**Note:** It is possible that Python is already installed on your system for 
 other programs. If it is, please make sure it is at least version 2.7 and 
@@ -90,6 +85,12 @@ installer on Linux.)
 After that's downloaded, run the installer just like you did for Python. Click 
 next through the screens. If there are some errors about keys not being found, 
 that's OK&mdash;just hit OK and click next until it's done.
+
+(**64-bit woes:** Some users have been reporting that this error occurs when 
+installing nflgame with 64-bit versions of Python in Windows: "No Python 
+installation found in the registry." I am unsure of what's causing 
+that&mdash;assuming they have a 64-bit CPU&mdash;but uninstalling the 64-bit 
+Python and installing the "Python 2.7.3 Windows Installer" seems to fix it.)
 
 Once that's complete, everything should be installed and ready to go. Open your 
 start menu, find the Python2.7 folder, click it, and then click on the "IDLE" 
