@@ -38,8 +38,8 @@ P.Hillis 318
 B.Green-Ellis 314
 ```
 
-By the end of this tutorial, you'll be able to construct your own answers to 
-equally arbitrary questions!
+By the end of this tutorial, you'll be able to construct your own 
+answers&mdash;on your own computer&mdash;to equally arbitrary questions!
 
 # Who should be reading this?
 
