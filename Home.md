@@ -1,1 +1,1 @@
-Welcome to the nflgame wiki!
+* [Tutorial for non programmers: Installation and examples](https://github.com/BurntSushi/nflgame/wiki/Tutorial-for-non-programmers:-Installation-and-examples)
