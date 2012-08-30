@@ -1,6 +1,10 @@
 # What is nflgame?
 
-nflgame is a convenient tool that can be used to programmatically analyze statistics from NFL games. The data is retrieved directly from NFL.com. In fact, it's the same data used to power NFL.com's live updating Game Center. (For the curious, the data is not scraped---it is taken directly from a JSON feed.)
+nflgame is a convenient tool that can be used to programmatically analyze 
+statistics from NFL games. The data is retrieved directly from NFL.com. In 
+fact, it's the same data used to power NFL.com's live updating Game Center. 
+(For the curious, the data is not scraped---it is taken directly from a JSON 
+feed.)
 
 Even if you aren't a programmer, I believe nflgame should still be simple and intuitive enough to at least play around with. At the very least, you can export all of the data to Excel where you might be more comfortable.
 
