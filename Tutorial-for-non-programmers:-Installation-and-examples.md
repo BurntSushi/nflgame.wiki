@@ -10,6 +10,37 @@ Even if you aren't a programmer, I believe nflgame should still be simple and
 intuitive enough to at least play around with. At the very least, you can 
 export all of the data to Excel where you might be more comfortable.
 
+# Teaser
+
+Quick, who lead the league in rushing between weeks 10 and 14 of the 2010 
+regular season?
+
+I won't make you hunt down the answer. Here's five lines of code that lists the 
+top ten rushers in weeks 10-14 of the 2009 season:
+
+```python
+>>> import nflgame
+>>> games = nflgame.games(2010, week=[10, 11, 12, 13, 14])
+>>> players = nflgame.combine(games)
+>>> for p in players.rushing().sort("rushing_yds").limit(10):
+...     print p, p.rushing_yds
+...     
+... 
+M.Jones-Drew 531
+J.Charles 418
+K.Moreno 381
+M.Turner 368
+A.Foster 366
+F.Jackson 350
+M.Forte 347
+L.Blount 331
+P.Hillis 318
+B.Green-Ellis 314
+```
+
+By the end of this tutorial, you'll be able to construct your own answers to 
+equally arbitrary questions!
+
 # Who should be reading this?
 
 This tutorial is particularly targeted at people with little or no programming 
