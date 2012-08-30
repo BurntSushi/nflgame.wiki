@@ -4,11 +4,17 @@ nflgame is a convenient tool that can be used to programmatically analyze statis
 
 Even if you aren't a programmer, I believe nflgame should still be simple and intuitive enough to at least play around with. At the very least, you can export all of the data to Excel where you might be more comfortable.
 
+# Who should be reading this?
+
+This tutorial is particularly targeted at people with little or no programming experience. Those with programming experience should feel encouraged to skip ahead and skim the examples for how to use nflgame's API. (However, you may find [nflgame's API documentation](http://burntsushi.net/doc/nflgame/) to be more appropriately condensed.)
+
 # How do I install it?
 
-nflgame is written in Python, which is an extremely popular programming language. Python can run on many platforms, including Windows, Linux and Mac. In order for you to be able to use nflgame, you'll first have to install Python. Python can be downloaded at [python.org](http://python.org/download/). If you're using Windows, you'll want to download either the "Python 2.7.3 Windows Installer" or "Python 2.7.3 Windows X86-64 Installer" file. If you know you have a 64 bit system, choose the second. Otherwise, there is no harm in using the first.
+nflgame is written in Python, which is a popular programming language. Python can run on many platforms, including Windows, Linux and Mac. In order for you to be able to use nflgame, you'll first have to install Python. Python can be downloaded at [python.org](http://python.org/download/). If you're using Windows, you'll want to download either the "Python 2.7.3 Windows Installer" or "Python 2.7.3 Windows X86-64 Installer" file. If you know you have a 64 bit system, choose the second. Otherwise, there is no harm in using the first.
 
-(Note: It is possible that Python is already installed on your system for other programs. If it is, please make sure it is at least version 2.7 and **not** 3.x.x. If it isn't, just proceed with these instructions as normal---installing a different version shouldn't interfere with existing installations.)
+(**Note:** It is possible that Python is already installed on your system for other programs. If it is, please make sure it is at least version 2.7 and **not** 3.x.x. If it isn't, just proceed with these instructions as normal---installing a different version shouldn't interfere with existing installations.)
+
+(**Note for Mac/Linux users:** You very likely already have Python on your system. Please make sure that Python 2.7.x is installed, and if it isn't, use your distribution's package manager to install it. Once that's done, you should be able to install nflgame by simply running `sudo pip-2.7 install nflgame`. You can now skip ahead to the next section.)
 
 After it has downloaded, run the installer and hit next through the install screens. After that's done, there should be a new entry in your start menu called something like "Python2.7". Remember that, because we're going to use a program in that Python2.7 folder in a bit. Python is now installed on your system.
 
@@ -19,6 +25,8 @@ After that's downloaded, run the installer just like you did for Python. Click n
 Once that's complete, everything should be installed and ready to go. Open your start menu, find the Python2.7 folder, click it, and then click on the "IDLE" program.
 
 # Using IDLE and nflgame to get NFL statistics
+
+(**Note for Mac/Linux users:** Instead of using IDLE, simply open a terminal and type `python2.7`, or if that doesn't work, `python2`&mdash;and then hit enter.)
 
 If you're following along, you should have the IDLE program open. IDLE is an *interpreter* which allows you to run Python code on the fly. You can do a little experimenting and try some basic math:
 
@@ -76,7 +84,7 @@ We can do the same thing for rushing, receiving, defense or kicking:
 [S.Gostkowski, B.Coutu]
 ```
 
-To close out this first section, let's see how we can look at more than a player's name. In order to this, we need something called a loop---which is simply a way to walk through each player in the lists we printed above, and do *something* with each player. For example, we could print each passer's attempts, completions and yards:
+To close out this first section, let's see how we can look at more than a player's name. In order to do this, we need something called a loop---which is simply a way to walk through each player in the lists we printed above, and do *something* with each player. For example, we could print each passer's attempts, completions and yards:
 
 ```python
 >>> for p in game.players.passing():
@@ -89,3 +97,38 @@ R.Fitzpatrick 29 46 307
 ```
 
 Here we use Python's for loop to walk through each player that has a passing statistic. We store each player in the variable `p`. Finally, since we restricted our list of players to players that have passed the ball, we can access passing statistics such as `passing_cmp`, `passing_att` and `passing_yds`---which are properties of the player stored in `p`.
+
+## Filtering player lists
+
+In the previous section, we saw how to get lists of players with certain statistics like passing, rushing or receiving. But what if we want to filter those players even more? Perhaps we're only interested in players on the defense that have two interceptions:
+
+```python
+>>> print game.players.defense().filter(defense_int=2)
+[S.Moore]
+```
+
+The `filter` method here filters only the players with defensive stats since we've used `game.players.defense()`. The filter says, "Take only players in the list whose property `defense_int` is equivalent to 2." We can also use filter to look at only the home team players:
+
+```python
+>>> print game.players.filter(home=True)
+[B.Hoyer, T.Brady, B.Green-Ellis, A.Hernandez, J.Edelman, S.Ridley, D.Woodhead, R.Gronkowski, W.Welker, S.Gostkowski, Z.Mesko, M.Slater, K.Arrington, M.Anderson, J.Mayo, A.Molden, N.Jones, P.
+Chung, B.Deaderick, D.Fletcher, D.McCourty, V.Wilfork, N.Koutouvides, R.Ninkovich, K.Love, L.Polite, B.Spikes, S.Moore]
+```
+
+In this case, New England is the home team, so only players on the Patriots are returned.
+
+A more advanced use of `filter` is to use *functions* to determine whether a particular stat should be filtered or not. For example, here we look at every player in the game with *at least* one interception:
+
+```python
+>>> print game.players.defense().filter(defense_int=lambda x: x >= 1)
+[A.Molden, D.McCourty, S.Moore, N.Barnett]
+```
+
+And finally, filter attributes can be combined:
+
+```python
+>>> print game.players.defense().filter(home=True, defense_int=lambda x: x >= 1)
+[A.Molden, D.McCourty, S.Moore]
+```
+
+Which returns only players on the home team that have at least one interception.
