@@ -26,16 +26,16 @@ top ten rushers in weeks 10-14 of the 2009 season:
 ...     print p, p.rushing_yds
 ...     
 ... 
-M.Jones-Drew 531
-J.Charles 418
-K.Moreno 381
-M.Turner 368
-A.Foster 366
-F.Jackson 350
-M.Forte 347
-L.Blount 331
-P.Hillis 318
-B.Green-Ellis 314
+M.Jones-Drew 632
+M.Turner 480
+A.Foster 466
+F.Jackson 462
+K.Moreno 462
+J.Charles 458
+P.Hillis 426
+C.Johnson 416
+S.Jackson 405
+B.Green-Ellis 401
 ```
 
 By the end of this tutorial, you'll be able to construct your own 
@@ -447,6 +447,8 @@ What if you wanted to see who passed for the most touchdowns in the first five
 weeks of the 2011 season?
 
 ```python
+>>> games1_5 = nflgame.games(2011, week=[1, 2, 3, 4, 5])
+>>> players = nflgame.combine(games1_5)
 >>> for p in players.passing().sort("passing_tds").limit(20):
 ...     print p, p.passing_tds
 ...     
