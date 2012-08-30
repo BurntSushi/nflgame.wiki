@@ -215,8 +215,9 @@ defense that have two interceptions:
 
 The `filter` method here filters only the players with defensive stats since 
 we've used `game.players.defense()`. The filter says, "Take only players in the 
-list whose property `defense_int` is equivalent to 2." We can also use filter 
-to look at only the home team players:
+list whose property `defense_int` is equivalent to 2."
+
+We can also use filter to look at only the home team players:
 
 ```python
 >>> print game.players.filter(home=True)
@@ -476,12 +477,8 @@ Or perhaps how many touchdowns Brady threw at home in 2010?
 
 ```python
 >>> nehome = nflgame.games(2010, home="NE")
->>> len(nehome)
-8
 >>> players = nflgame.combine(nehome)
 >>> brady = players.name("T.Brady")
->>> print p, p.passing_tds
-P.Rivers 5
 >>> print brady, brady.passing_tds
 T.Brady 16
 ```
@@ -533,4 +530,18 @@ season in just a single line:
 ```python
 >>> nflgame.combine(nflgame.games(2011)).csv("2011.csv")
 ```
+
+# What now?
+
+This tutorial has covered the essentials of what nflgame has to offer. 
+nflgame's convenient API&mdash;coupled with the ability to gave live updates as 
+games are being played make the possibilities of what you can do with nflgame 
+limitless. (Perhaps a well built and open source piece of fantasy football 
+software?)
+
+If you think your Python-fu is up to challenge, check out
+[nflgame's API](http://burntsushi.net/doc/nflgame/), which offers a complete 
+look at what nflgame has to offer.
+
+Have fun!
 
