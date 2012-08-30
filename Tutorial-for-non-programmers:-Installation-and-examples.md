@@ -211,3 +211,105 @@ And finally, filter attributes can be combined:
 ```
 
 Which returns only players on the home team that have at least one interception.
+
+## Sorting results
+
+One of the most important aspects of viewing statistics is the ability to sort 
+them. Sorting works much like everything else we've seen so far. It is a method 
+that can be used on any list of players.
+
+For example, we might want to see a list of rushing leaders in the game by 
+yards:
+
+```python
+>>> for p in game.players.rushing().sort("rushing_yds"):
+>>> ...     print p, p.rushing_att, p.rushing_yds
+>>> ...     
+>>> ... 
+S.Ridley 15 81
+C.Spiller 13 60
+R.Fitzpatrick 5 36
+A.Hernandez 2 26
+B.Green-Ellis 7 22
+J.Edelman 1 6
+G.Wilson 1 6
+D.Woodhead 1 5
+T.Choice 1 4
+B.Hoyer 3 -2
+```
+
+Or we could sort rushers by attempts:
+
+```python
+>>> for p in game.players.rushing().sort("rushing_att"):
+>>> ...     print p, p.rushing_att, p.rushing_yds
+>>> ...     
+>>> ... 
+S.Ridley 15 81
+C.Spiller 13 60
+B.Green-Ellis 7 22
+R.Fitzpatrick 5 36
+B.Hoyer 3 -2
+A.Hernandez 2 26
+J.Edelman 1 6
+D.Woodhead 1 5
+G.Wilson 1 6
+T.Choice 1 4
+```
+
+## Getting a particular player's statistics
+
+Perhaps you only care about the statistics of a few star players. nflgame 
+provides a way to look up statistics by player name:
+
+```python
+>>> tom_brady = game.players.name("T.Brady")
+>>> print tom_brady, "\n", tom_brady.formatted_stats()
+T.Brady 
+passing_twoptm: 0, passing_twopta: 0, passing_att: 35, passing_ints: 1, passing_tds: 3, passing_yds: 338, passing_cmp: 23, fumbles_lost: 0, fumbles_trcv: 1, fumbles_rcv: 1, fumbles_tot: 1, fu
+mbles_yds: 0
+```
+
+Here we use the `name` method which works on any list of players. It searches 
+the current list of players with a player that has a name matching the one 
+provided. (**Note:** Names are always first initial, followed by a ".", 
+followed by the last name with *no* spaces. The names are this way because it 
+is how the NFL formats their GameCenter data.) If no player is found, a special 
+value called `None` is returned.
+
+In this example, we load a player into the aptly named `tom_brady` variable. We 
+then print the player's name and a roughly formatted list of all statistics 
+available for the player in this particular game. The formatted statistics are 
+accessed with the `formatted_stats` method, which works on every player. (There 
+is also an `all_stats` method that returns a dictionary of statistics.)
+
+## Who scored?
+
+Another convenience method that works on any list of players is the 
+`touchdowns` method. It filters out the players to only those who have hit 
+pay-dirt. For example, we can look at every player who scored in this game:
+
+```python
+>>> for p in game.players.touchdowns():
+>>> ...     print p, p.tds()
+>>> ...     
+>>> ... 
+T.Brady 3
+B.Green-Ellis 2
+A.Hernandez 1
+R.Gronkowski 2
+R.Fitzpatrick 2
+C.Spiller 1
+T.Choice 1
+St.Johnson 1
+```
+
+For each player, we print out the player's name and the total number of 
+touchdowns credited to the player across all statistical categories.
+
+## Game information
+
+There is a host of information related to the game itself that may also be 
+interesting to see. Such things include the current game time, the score, the 
+quarter, scoring plays, etc.
+
