@@ -534,7 +534,7 @@ season in just a single line:
 # What now?
 
 This tutorial has covered the essentials of what nflgame has to offer. 
-nflgame's convenient API&mdash;coupled with the ability to gave live updates as 
+nflgame's convenient API&mdash;coupled with the ability to get live updates as 
 games are being played make the possibilities of what you can do with nflgame 
 limitless. (Perhaps a well built and open source piece of fantasy football 
 software?)
