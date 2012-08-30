@@ -58,6 +58,11 @@ downloaded at [python.org](http://python.org/download/). If you're using
 Windows, you'll want to download either the "Python 2.7.3 Windows Installer" or 
 "Python 2.7.3 Windows X86-64 Installer" file. If you know you have a 64 bit 
 system, choose the second. Otherwise, there is no harm in using the first.
+(Some users have been reporting that this error occurs when installing nflgame 
+with 64-bit versions of Python in Windows: "No Python installation found in the 
+registry." I am unsure of what's causing that&mdash;assuming they have a 64-bit 
+CPU&mdash;but uninstalling the 64-bit Python and installing the "Python 2.7.3 
+Windows Installer" seems to fix it.)
 
 (**Note:** It is possible that Python is already installed on your system for 
 other programs. If it is, please make sure it is at least version 2.7 and 
