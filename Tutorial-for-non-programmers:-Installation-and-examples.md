@@ -541,7 +541,7 @@ games are being played make the possibilities of what you can do with nflgame
 limitless. (Perhaps a well built and open source piece of fantasy football 
 software?)
 
-If you think your Python-fu is up to challenge, check out
+If you think your Python-fu is up to snuff, check out
 [nflgame's API](http://burntsushi.net/doc/nflgame/), which offers a complete 
 look at what nflgame has to offer.
 
