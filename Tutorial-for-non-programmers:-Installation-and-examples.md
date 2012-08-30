@@ -311,5 +311,41 @@ touchdowns credited to the player across all statistical categories.
 
 There is a host of information related to the game itself that may also be 
 interesting to see. Such things include the current game time, the score, the 
-quarter, scoring plays, etc.
+quarter, scoring plays, etc. Here are a couple examples:
 
+```python
+>>> print g.winner
+NE
+>>> print g.game_over()
+True
+>>> print g.score_home, g.score_away
+49 21
+```
+
+And of course, checking out all of the scoring in this game is particularly
+startling:
+
+```python
+>>> for score_play in g.scores:
+...     print score_play
+...     
+... 
+BUF - Q1 - TD - T.Choice 4 yd. run (B.Coutu kick is good) Drive: 8 plays, 80 yards in 3:42
+BUF - Q1 - TD - St.Johnson 18 yd. pass from R.Fitzpatrick (B.Coutu kick is good) Drive: 10 play
+s, 70 yards in 4:33
+BUF - Q1 - TD - C.Spiller 15 yd. pass from R.Fitzpatrick (B.Coutu kick is good) Drive: 6 plays,
+ 82 yards in 3:07
+NE - Q2 - TD - B.Green-Ellis 1 yd. run (S.Gostkowski kick is good) Drive: 9 plays, 77 yards in
+3:50
+NE - Q2 - TD - A.Hernandez 39 yd. pass from T.Brady (S.Gostkowski kick is good) Drive: 7 plays,
+ 81 yards in 3:17
+NE - Q3 - FG - S.Gostkowski 47 yd. Field Goal Drive: 9 plays, 50 yards in 2:41
+NE - Q3 - FG - S.Gostkowski 20 yd. Field Goal Drive: 9 plays, 71 yards in 3:25
+NE - Q3 - TD - R.Gronkowski 17 yd. pass from T.Brady (D.Woodhead run) Drive: 5 plays, 25 yards
+in 2:22
+NE - Q4 - TD - B.Green-Ellis 3 yd. run (S.Gostkowski kick is good) Drive: 2 plays, 47 yards in
+0:48
+NE - Q4 - TD - R.Gronkowski 7 yd. pass from T.Brady (S.Gostkowski kick is good) Drive: 14 plays
+, 88 yards in 7:21
+NE - Q4 - TD - S.Moore 21 yd. interception return (S.Gostkowski kick is good)
+```
