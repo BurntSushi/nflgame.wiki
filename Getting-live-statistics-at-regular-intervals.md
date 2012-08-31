@@ -44,6 +44,9 @@ Q4 10:58 :: SF (35) vs. SD (3)
 Q3 15:00 :: ARI (7) vs. DEN (0)
 ```
 
+If you're following along at home, simply press `Ctrl-C` on your keyboard
+to return to a prompt. Otherwise `nflgame.live.run` will run forever!
+
 # How does it work?
 
 The live module only makes a single function available: `run`. `run` has one 
