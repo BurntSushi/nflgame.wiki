@@ -100,8 +100,8 @@ whenever a game is over?
 ...     
 ... 
 >>> nflgame.live.run(cb)
->>> SF vs SD is all over. SF wins!
->>> Q3 03:28 :: ARI (10) vs. DEN (0)
+SF vs SD is all over. SF wins!
+Q3 03:28 :: ARI (10) vs. DEN (0)
 ```
 
 Since a completed game is only in `completed` once, the message that SF won is 
