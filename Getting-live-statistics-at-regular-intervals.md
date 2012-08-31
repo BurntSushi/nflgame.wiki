@@ -77,8 +77,8 @@ nflgame.live.run(cb, active_interval=60, stop=stoptime)
 ```
 
 Since the stop time is not related to game times, you don't need to worry about 
-timezone information---just working in your local time will work. (So long as 
-the time on your computer is set correctly!)
+timezone information&mdash;just working in your local time will work. (So long 
+as the time on your computer is set correctly!)
 
 If `stop` is not set, `run` will never terminate. (So you'll need to kill it 
 with something like `Ctrl-C`.)
