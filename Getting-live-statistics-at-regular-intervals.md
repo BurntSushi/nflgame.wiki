@@ -15,6 +15,9 @@ necessary for knowing whether a game that starts at 1PM in the US/Eastern
 time zone is actually playing even if you don't live in the US/Eastern 
 timezone.
 
+Also, you'll need at least version **1.0.5** of nflgame to use the `live`
+module.
+
 # Teaser
 
 As I'm typing this, there are three preseason games currently being played in 
