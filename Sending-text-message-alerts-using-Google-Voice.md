@@ -46,7 +46,7 @@ Also, if you noticed&mdash;we didn't do anything with NFL statistics! You could
 use `nflgame.alert` to send alerts for any reason whatsoever. But in this 
 tutorial, we'll stick to NFL updates.
 
-# Getting live games scores every 10 minutes
+# Getting live game scores every 10 minutes
 
 Back in the days before Digital Video Recorders were prevalent, if you missed 
 an NFL game, you were probably out of luck. In my circle of friends, if someone 
@@ -61,7 +61,8 @@ for help on using it. Notably, it requires that
 
 For instance, this example will check for game scores every ten minutes (600
 seconds) and send you a text message with the scores of every game that is
-being played:
+being played: (Remember to fill in your phone number and Google Voice account 
+information.)
 
 ```python
 import nflgame
@@ -82,8 +83,6 @@ def cb(active, completed):
 
 nflgame.live.run(cb, active_interval=600)
 ```
-
-Remember to fill in your phone number and Google Voice account information.
 
 We could also adapt our example to send a special text declaring a winner 
 whenever a game has been completed:
