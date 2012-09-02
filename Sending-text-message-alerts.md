@@ -1,6 +1,6 @@
 If we want to continue to leverage nflgame's ability to gather statistics from
 games currently being played, the next logical step is to devise a way to send 
-alerts. Alerts are typically sent via email or text message (SMS)---in this 
+alerts. Alerts are typically sent via email or text message (SMS)&mdash;in this 
 tutorial we will focus on sending the latter kind of alert.
 
 Before moving on, we first have to mention the dependencies required in order 
@@ -36,9 +36,9 @@ So how about an example?
 If you run the above code after adding in your information, you should receive 
 a text message momentarily with a message that reads `Hello, world!`. Cool, eh?
 
-Also, if you noticed---we didn't do anything with NFL statistics! You could use 
-`nflgame.alert` to send alerts for any reason whatsoever. But in this tutorial, 
-we'll stick to NFL updates.
+Also, if you noticed&mdash;we didn't do anything with NFL statistics! You could 
+use `nflgame.alert` to send alerts for any reason whatsoever. But in this 
+tutorial, we'll stick to NFL updates.
 
 # Getting live games scores every 10 minutes
 
