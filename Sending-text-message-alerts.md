@@ -8,8 +8,9 @@ to use the `nflgame.alert` module, which provides convenience functions for
 sending different kinds of alerts.
 
 First, `nflgame.alert` currently requires you to have a [Google 
-Voice](http://voice.google.com) account, which is used to actually send text 
-messages. Signing up for one is free. Secondly, you'll need to install 
+Voice](http://voice.google.com) account, which is used to send text 
+messages. Signing up for one is free (sending text messages is also free). 
+Secondly, you'll need to install 
 [pygooglevoice](https://code.google.com/p/pygooglevoice/) which is used to talk 
 to Google Voice. To install pygooglevoice, [download the latest 
 release](https://code.google.com/p/pygooglevoice/downloads/list) (called 
