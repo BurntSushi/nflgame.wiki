@@ -18,6 +18,11 @@ release](https://code.google.com/p/pygooglevoice/downloads/list) (called
 install` in the directory where `setup.py` is located. (i.e., where you 
 extracted the downloaded file.)
 
+(**Warning:** Google Voice caps the number of texts you can send in some 
+interval. The wisdom of the Internet seems to report 200 text messages in 24 
+hours, but this is merely a rough estimate. Sending a lot of text messages in 
+rapid succession could also prevent you from sending more.)
+
 # The `nflgame.alert` module
 
 There are only two functions that you need from the `nflgame.alert` module: 
