@@ -8,13 +8,16 @@ to use `nflgame.alert` to send texts via Google Voice.
 
 First, you'll need to have a [Google Voice](http://voice.google.com) account, 
 which is used to send text messages. Signing up for one is free (sending text 
-messages is also free). Secondly, you'll need to install 
+messages is also free). Second, you'll need to install 
 [pygooglevoice](https://code.google.com/p/pygooglevoice/) which is used to talk 
 to Google Voice. To install pygooglevoice, [download the latest 
 release](https://code.google.com/p/pygooglevoice/downloads/list) (called 
 "Python source code"), then extract it. You then have to run `python2 setup.py 
 install` in the directory where `setup.py` is located. (i.e., where you 
 extracted the downloaded file.)
+
+Finally, you'll need version **1.0.6** of nflgame, which is the first version
+to contain the `nflgame.alert` module.
 
 (**Warning:** Google Voice caps the number of texts you can send in some 
 interval. The wisdom of the Internet seems to report 200 text messages in 24 
