@@ -21,7 +21,11 @@ extracted the downloaded file.)
 (**Warning:** Google Voice caps the number of texts you can send in some 
 interval. The wisdom of the Internet seems to report 200 text messages in 24 
 hours, but this is merely a rough estimate. Sending a lot of text messages in 
-rapid succession could also prevent you from sending more.)
+rapid succession could also prevent you from sending more. In lieu of Google
+Voice, `nflgame.alert` also provides a way of sending SMS messages using
+an SMTP server such as your GMail account. There is more explanation and
+examples in [nflgame.alert's API 
+documentation](http://burntsushi.net/doc/nflgame/nflgame.alert-module.html).)
 
 # The `nflgame.alert` module
 
