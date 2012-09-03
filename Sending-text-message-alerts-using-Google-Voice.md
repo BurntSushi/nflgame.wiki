@@ -16,8 +16,8 @@ release](https://code.google.com/p/pygooglevoice/downloads/list) (called
 install` in the directory where `setup.py` is located. (i.e., where you 
 extracted the downloaded file.)
 
-Finally, you'll need version **1.0.6** of nflgame, which is the first version
-to contain the `nflgame.alert` module.
+Finally, you'll need at least version **1.0.6** of nflgame, which is the first 
+version to contain the `nflgame.alert` module.
 
 (**Warning:** Google Voice caps the number of texts you can send in some 
 interval. The wisdom of the Internet seems to report 200 text messages in 24 
