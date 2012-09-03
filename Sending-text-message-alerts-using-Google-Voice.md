@@ -3,14 +3,12 @@ games currently being played, the next logical step is to devise a way to send
 alerts. Alerts are typically sent via email or text message (SMS)&mdash;in this 
 tutorial we will focus on sending the latter kind of alert.
 
-Before moving on, we first have to mention the dependencies required in order 
-to use the `nflgame.alert` module, which provides convenience functions for 
-sending different kinds of alerts.
+Before moving on, we have to outline the dependencies required in order 
+to use `nflgame.alert` to send texts via Google Voice.
 
-First, `nflgame.alert` currently requires you to have a [Google 
-Voice](http://voice.google.com) account, which is used to send text 
-messages. Signing up for one is free (sending text messages is also free). 
-Secondly, you'll need to install 
+First, you'll need to have a [Google Voice](http://voice.google.com) account, 
+which is used to send text messages. Signing up for one is free (sending text 
+messages is also free). Secondly, you'll need to install 
 [pygooglevoice](https://code.google.com/p/pygooglevoice/) which is used to talk 
 to Google Voice. To install pygooglevoice, [download the latest 
 release](https://code.google.com/p/pygooglevoice/downloads/list) (called 
@@ -23,7 +21,8 @@ interval. The wisdom of the Internet seems to report 200 text messages in 24
 hours, but this is merely a rough estimate. Sending a lot of text messages in 
 rapid succession could also prevent you from sending more. In lieu of Google
 Voice, `nflgame.alert` also provides a way of sending SMS messages using
-an SMTP server such as your GMail account. There is more explanation and
+an SMTP server such as your GMail account&mdash;but you'll need to know the
+cell phone carrier of the recipient. There is more explanation and
 examples in [nflgame.alert's API 
 documentation](http://burntsushi.net/doc/nflgame/nflgame.alert-module.html).)
 
