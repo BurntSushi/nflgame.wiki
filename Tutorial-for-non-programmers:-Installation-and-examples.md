@@ -49,6 +49,12 @@ ahead and skim the examples for how to use nflgame's API. (However, you may
 find [nflgame's API documentation](http://burntsushi.net/doc/nflgame/) to be 
 more appropriately condensed.)
 
+If you're a Mac user and need help installing Python and nflgame, please see
+the [Mac Installation 
+Tutorial](https://github.com/BurntSushi/nflgame/wiki/Mac-Installation-Tutorial).
+Once you've installed nflgame, please come back here and skip to the
+**Using IDLE and nflgame to get NFL statistics** section.
+
 # How do I install it?
 
 nflgame is written in Python, which is a popular programming language. Python 
