@@ -1,5 +1,6 @@
 * [Tutorial for non programmers: Installation and examples](https://github.com/BurntSushi/nflgame/wiki/Tutorial-for-non-programmers:-Installation-and-examples)
 * [Mac Installation Tutorial](https://github.com/BurntSushi/nflgame/wiki/Mac-Installation-Tutorial)
+* [Android Installation Tutorial](https://github.com/BurntSushi/nflgame/wiki/Android-Installation-Tutorial)
 * [Getting live statistics at regular intervals](https://github.com/BurntSushi/nflgame/wiki/Getting-live-statistics-at-regular-intervals)
 * [Sending text message alerts using Google Voice](https://github.com/BurntSushi/nflgame/wiki/Sending-text-message-alerts-using-Google-Voice)
 * [nflgame API documentation](http://burntsushi.net/doc/nflgame/)
