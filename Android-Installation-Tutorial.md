@@ -11,7 +11,8 @@ steps are similar, but I can't tell you exactly.
 
 I apologize if this is overly simplistic.
 
-1. Copy nflgame to a location you can see from a Finder window
+### Copy nflgame to a location you can see from a Finder window
+
 For me, nflgame is installed in /Library/Python/2.7/site-packages/nflgame. I
 don't know how to see that directory from a Finder window. I only know my 
 "User"
@@ -34,7 +35,8 @@ Of course, if you can see the /Library directory in a Finder window, you do not
 need to do this. You may also want to clean up the temp directory when you are
 done.
 
-2. Download Android File Transfer to your Mac
+### Download Android File Transfer to your Mac
+
 You need an application called Android File Transfer on your Mac. This allows
 you to connect to your android device as a hard drive and copy to it. As I type
 this, I realize I previously downloaded Android File Transfer from Android.com,
@@ -43,30 +45,35 @@ can find it here:
 
 http://www.android.com/filetransfer/
 
-3. Install QPython on your Android device
+### Install QPython on your Android device
+
 You need a Python interpreter for the Android device. This one works for me and
 looks fine. Go to Google Play Store and download QPython. I downloaded two apps
 - one is for editing scripts and typing Python commands in a shell and the
 second simply runs scripts. Both apps are by Pipal Mobile Lab. The first app is
 "QPython - Python for Android" and the second is "QPython Player for Android".
 
-4. Connect your Android device to your PC via USB.
+### Connect your Android device to your PC via USB.
+
 When you plug in your device, "Android File Transfer" starts up and opens what
 looks like a Finder window.
 
-5. Locate the directory on your Android device to copy nflgame
+### Locate the directory on your Android device to copy nflgame
+
 Installation of the QPython apps creates a directory on your sdcard. The
 directory is "com.hipipal.qypyplus". Under that directory is a sub-directory
 called "lib" and under that is "site-packages". You will want to copy nflgame 
 to
 site-packages.
 
-6. Open a finder window so that you can look at the files on your Mac.
+### Open a finder window so that you can look at the files on your Mac.
+
 In Finder, go to the temp directory you copied nflgame to. You now have the
 files on your Mac in one window and the files on your Android device in the
 other.
 
-7. Copy nflgame
+### Copy nflgame
+
 Click on the nflgame directory in the Finder window and drag it to the
 site-packages directory in the Android File Transfer window. It takes about two
 minutes to copy all the files.
