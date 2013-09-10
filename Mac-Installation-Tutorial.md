@@ -68,5 +68,13 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> 
 ```
 
+## Updating nflgame
+From time to time a new version of `nflgame` is released.  With `pip` staying up-to-date is easy.
+
+```
+sudo pip install --upgrade nflgame
+```
+
+
 Smells like victory.
    
