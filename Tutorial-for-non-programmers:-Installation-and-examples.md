@@ -337,7 +337,7 @@ pay-dirt. For example, we can look at every player who scored in this game:
 
 ```python
 >>> for p in game.players.touchdowns():
->>> ...     print p, p.tds()
+>>> ...     print p, p.tds
 >>> ...     
 >>> ... 
 T.Brady 3
