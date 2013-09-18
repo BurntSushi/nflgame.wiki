@@ -96,7 +96,10 @@ that's OK&mdash;just hit OK and click next until it's done.
 installing nflgame with 64-bit versions of Python in Windows: "No Python 
 installation found in the registry." I am unsure of what's causing 
 that&mdash;assuming they have a 64-bit CPU&mdash;but uninstalling the 64-bit 
-Python and installing the "Python 2.7.3 Windows Installer" seems to fix it.)
+Python and installing the "Python 2.7.3 Windows Installer" seems to fix it.
+Alternatively, another user has suggested to install Python with the
+"Only available to me" option checked instead of "available to all Windows
+users.")
 
 Once that's complete, everything should be installed and ready to go. Open your 
 start menu, find the Python2.7 folder, click it, and then click on the "IDLE" 
