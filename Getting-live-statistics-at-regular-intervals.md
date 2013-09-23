@@ -26,7 +26,7 @@ score of the game at 15 second intervals, all I need is 5 lines of code:
 
 ```python
 >>> import nflgame.live
->>> def cb(active, completed):
+>>> def cb(active, completed, diffs):
 ...     for g in active:
 ...         h, sh, a, sa = g.home, g.score_home, g.away, g.score_away
 ...         print '%s :: %s (%d) vs. %s (%d)' % (g.time(), h, sh, a, sa)
@@ -54,10 +54,11 @@ to return to a prompt. Otherwise `nflgame.live.run` will run forever!
 
 The live module only makes a single function available: `run`. `run` has one 
 manadatory parameter: a callback function that is called every time game 
-statistics are updated. The callback function must accept two parameters: a 
+statistics are updated. The callback function must accept three parameters: a 
 list of games that are active (which means they are currently being played or 
-are about to start) and a list of games that have just completed. A game can 
-never be in both lists, and a game shows up in the completed list only once.
+are about to start), a list of games that have just completed and a list of
+differences between games. A game can never be in both lists, and a game shows 
+up in the completed list only once.
 
 `run` also has three optional parameters. The optional 
 parameters consist of an active and an inactive interval in seconds, and a time 
@@ -93,7 +94,7 @@ whenever a game is over?
 
 ```python
 >>> import nflgame.live
->>> def cb(active, completed):
+>>> def cb(active, completed, diffs):
 >>>     for g in completed:
 >>>       print '%s vs %s is over. %s wins!' % (g.home, g.away, g.winner)
 ...     for g in active:
@@ -120,7 +121,7 @@ printing the passing leaders:
 ```python
 import nflgame.live
 
-def cb(active, completed):
+def cb(active, completed, diffs):
     for game in active:
         # Remember, it is possible for an active game to have not started yet.
         # However, sometimes NFL.com provides some data before the game starts.
