@@ -79,7 +79,7 @@ phone = 'YOUR PHONE NUMBER'
 email = 'YOUR GOOGLE EMAIL ADDRESS'
 passwd = 'YOUR GOOGLE PASSWORD'
 
-def cb(active, completed):
+def cb(active, completed, diffs):
     scores = []
     for g in active:
         fmt = '{0} ({1}) vs {2} ({3})'
@@ -102,7 +102,7 @@ phone = 'YOUR PHONE NUMBER'
 email = 'YOUR GOOGLE EMAIL ADDRESS'
 passwd = 'YOUR GOOGLE PASSWORD'
 
-def cb(active, completed):
+def cb(active, completed, diffs):
     for g in completed:
         msg = '{0} beats {1}! Final score: {2} to {3}'
         msg = msg.format(g.winner, g.loser, g.score_home, g.score_away)
