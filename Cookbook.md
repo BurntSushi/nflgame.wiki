@@ -56,3 +56,14 @@ for p in players.filter(team__ne=opponent_team, passing_att__ge=1):
     print '%s, %d completions for %d yards and %d touchdowns.' \
           % (p.name, p.passing_cmp, p.passing_yds, p.passing_tds)
 ```
+
+# List the top 50 targeted Receivers during 2013 in weeks 1 thru 6
+
+```
+import nflgame
+games = nflgame.games(2013, week=[1, 2, 3, 4, 5, 6])
+players = nflgame.combine(games, plays=True)
+
+for p in players.sort('receiving_tar').limit(50):
+    print p, p.receiving_tar
+```
