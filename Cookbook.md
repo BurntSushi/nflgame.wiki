@@ -40,3 +40,19 @@ with open('All Players2.csv', 'wb') as csvfile:
             players[p].birthdate,
             players[p].college])
 ```
+
+# List all QBs that played against Buffalo
+
+This specific example lists all QBs that played against Buffalo in 2013.  You can update the team variable to meet your specific needs
+```
+import nflgame
+
+opponent_team = 'BUF'
+
+games = nflgame.games_gen(2013, home=opponent_team, away=opponent_team)
+players = nflgame.combine_max_stats(games)
+
+for p in players.filter(team__ne=opponent_team, passing_att__ge=1):
+    print '%s, %d completions for %d yards and %d touchdowns.' \
+          % (p.name, p.passing_cmp, p.passing_yds, p.passing_tds)
+```
