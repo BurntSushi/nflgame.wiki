@@ -92,3 +92,46 @@ for game in games:
     print third_down(game.home, game.drives.plays())
     print third_down(game.away, game.drives.plays())
 ```
+
+# Calculate Number of Sacks for a Team
+
+This is spawned from Issue 48 - https://github.com/BurntSushi/nflgame/issues/48
+
+```
+import nflgame
+
+def get_total_sacks(s, w, t):
+	games = nflgame.games_gen(s, w, t, t)
+	plays = nflgame.combine_plays(games)
+
+	sks = 0
+	for p in plays.filter(team=t):
+		if p.defense_sk > 0:
+			sks += 1
+	return sks
+
+print get_total_sacks(2013, None, "BAL") 			#Get all sacks by Baltimore in all of 2013
+print get_total_sacks(2013, 7, "BAL")    			#Get all sacks by Baltimore in week 7 of 2013
+print get_total_sacks(2013, [1,2,3,4,5,6,7], "BAL") #Get all sacks by Baltimore in weeks 1 thru 7 of 2013
+```
+
+# Calculate Sack Yardage for a Team
+
+This is spawned from Issue 48 - https://github.com/BurntSushi/nflgame/issues/48
+
+```
+import nflgame
+
+def get_total_sack_yardage(s, w, t):
+	games = nflgame.games_gen(s, w, t, t)
+	plays = nflgame.combine_plays(games)
+
+	skyds = 0
+	for p in plays.filter(team=t, defense_sk__gt=0):
+		skyds += p.defense_sk_yds
+	return skyds
+
+print get_total_sack_yardage(2013, None, "BAL") 			#Get all sack yardage by Baltimore in all of 2013
+print get_total_sack_yardage(2013, 7, "BAL")    			#Get all sack yardage by Baltimore in week 7 of 2013
+print get_total_sack_yardage(2013, [1,2,3,4,5,6,7], "BAL")  #Get all sack yardage by Baltimore in weeks 1 thru 7 of 2013
+```
