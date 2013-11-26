@@ -135,3 +135,14 @@ print get_total_sack_yardage(2013, None, "BAL") 			#Get all sack yardage by Balt
 print get_total_sack_yardage(2013, 7, "BAL")    			#Get all sack yardage by Baltimore in week 7 of 2013
 print get_total_sack_yardage(2013, [1,2,3,4,5,6,7], "BAL")  #Get all sack yardage by Baltimore in weeks 1 thru 7 of 2013
 ```
+
+# Print Winners and Losers per Week
+
+This is spawned from Issue 28 - https://github.com/BurntSushi/nflgame/issues/28
+
+```
+import nflgame
+games = nflgame.games(2013, week=[1,2,3,4,5]) #Print for weeks 1-5 of the 2013 season - adjust as needed
+for g in games:
+	print "{0} Won Over {1} - Week {2}".format(g.winner, g.loser, g.schedule['week'])
+```
