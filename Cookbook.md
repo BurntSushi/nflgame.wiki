@@ -1,21 +1,21 @@
 # Table of Contents
 [Create a CSV file with all games in the 2013 Regular season](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#create-a-csv-file-with-all-games-in-the-2013-regular-season)  
 
-[Create a CSV file with all player names and demographics](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#)
+[Create a CSV file with all player names and demographics](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#create-a-csv-file-with-all-player-names-and-demographics)
 
-[List all QBs that played against Buffalo](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#)
+[List all QBs that played against Buffalo](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#list-all-qbs-that-played-against-buffalo)
 
-[List the top 50 targeted Receivers during 2013 in weeks 1 thru 6](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#)
+[List the top 50 targeted Receivers during 2013 in weeks 1 thru 6](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#list-the-top-50-targeted-receivers-during-2013-in-weeks-1-thru-6)
 
-[Calculate Third Down Conversion Rate for Week 1 games in 2013](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#)
+[Calculate Third Down Conversion Rate for Week 1 games in 2013](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#calculate-third-down-conversion-rate-for-week-1-games-in-2013)
 
-[Calculate Number of Sacks for a Team](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#)
+[Calculate Number of Sacks for a Team](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#calculate-number-of-sacks-for-a-team)
 
-[Calculate Sack Yardage for a Team](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#)
+[Calculate Sack Yardage for a Team](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#calculate-sack-yardage-for-a-team)
 
-[Print Winners and Losers per Week](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#)
+[Print Winners and Losers per Week](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#print-winners-and-losers-per-week)
 
-[Various Filtering of Drives in a Single Game (Patriots @ Bills)](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#)
+[Various Filtering of Drives in a Single Game (Patriots @ Bills)](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#various-filtering-of-drives-in-a-single-game-patriots--bills)
 
 [Basic Graphing using matplotlib](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#basic-graphing-using-matplotlib)
 
