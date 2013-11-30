@@ -192,7 +192,9 @@ For this example code to work you will need to install matplotlib and all of the
 
 Once you gotten familiar with the library you can follow these installation instructions - http://matplotlib.org/1.3.1/users/installing.html.  Be sure to install the other requirements like numpy and libpng.
 
-Once all has been installed the code below will generate a basic graph showing EJ Manuel's touchdowns thrown in 2013 as shown here ![EJ Manuel TDs](http://front9technologies.com/EJ Manuel 2013 TDs.png)
+Once all has been installed the code below will generate a basic graph showing EJ Manuel's touchdowns thrown in 2013 as shown below. ![EJ Manuel TDs](http://front9technologies.com/EJ Manuel 2013 TDs.png)
+
+You can also see a more advanced usage [on the Draftalyzer site here ](http://www.front9technologies.com/draftalyzer-fantasy-football-advice-passing-against-weeks-8-9-10-11-12.html) where we plot passing yards and TDs against along with Standard Deviation.
 
 ```
 import nflgame
