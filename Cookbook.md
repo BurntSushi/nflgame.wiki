@@ -146,3 +146,16 @@ games = nflgame.games(2013, week=[1,2,3,4,5]) #Print for weeks 1-5 of the 2013 s
 for g in games:
 	print "{0} Won Over {1} - Week {2}".format(g.winner, g.loser, g.schedule['week'])
 ```
+
+# Filter & Print Drives with More than 2 First Downs in the Buffalo / New England Week 1 Game in 2013
+
+```
+import nflgame
+#Retrieve the Week 1 BUF/NE game in 2013 
+g = nflgame.one(2013, 1, "BUF", "NE")
+
+#Filter to show only the drives with 3 or more first downs
+for drive in g.drives.filter(first_downs__ge=3):
+	#Print some info about the drive (number, team, number of first downs, result
+	print "Drive {0} - Team {1} - First Downs {2} - Result {3}\n".format(drive.drive_num, drive.team, drive.first_downs, drive.result)
+```
