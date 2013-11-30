@@ -183,3 +183,13 @@ print "\nFilter & Print Drives where the Offense has more Penalty Yards than the
 for drive in g.drives.filter(penalty_yds__lt=0):
 	print_drive_info(drive)
 ```
+
+# Basic Graphing using matplotlib
+
+It is said that a picture is worth a thousand words. Using the open source matplotlib we can graph the stats from nflgame to give a visual representation.
+
+Here are some example images:
+
+```
+
+```
