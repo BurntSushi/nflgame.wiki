@@ -6,3 +6,5 @@
 * [nflgame API documentation](http://burntsushi.net/doc/nflgame/)
 * [nflgame stat types](https://github.com/BurntSushi/nflgame/wiki/Stat-types)
 * [Get help](https://github.com/BurntSushi/nflgame/issues)
+* [Cookbook with Various Examples](https://github.com/BurntSushi/nflgame/wiki/Cookbook)
+* [Graphing Stats using matplotlib](https://github.com/BurntSushi/nflgame/wiki/Cookbook#basic-graphing-using-matplotlib)
