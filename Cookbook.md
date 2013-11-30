@@ -147,15 +147,39 @@ for g in games:
 	print "{0} Won Over {1} - Week {2}".format(g.winner, g.loser, g.schedule['week'])
 ```
 
-# Filter & Print Drives with More than 2 First Downs in the Buffalo / New England Week 1 Game in 2013
+# Various Filtering of Drives in a Single Game (Patriots @ Bills)
 
 ```
 import nflgame
-#Retrieve the Week 1 BUF/NE game in 2013 
+
+# Utility function to print out some basic info about a drive
+def print_drive_info(drive):
+	print "Drive {0} - Team {1} - First Downs {2} - Result {3} - Total Yds {4} - Penalty Yds {5} - Play Count {6} - Possession Time {7} ({8} seconds) - From {9} Until {10}".format(drive.drive_num, drive.team, drive.first_downs, drive.result, drive.total_yds, drive.penalty_yds, drive.play_cnt, drive.pos_time, drive.pos_time.total_seconds(), drive.field_start, drive.field_end)	
+
+#Find our game
 g = nflgame.one(2013, 1, "BUF", "NE")
 
-#Filter to show only the drives with 3 or more first downs
+print "\nFilter & Print Drives with 3 or more First Downs"
 for drive in g.drives.filter(first_downs__ge=3):
-	#Print some info about the drive (number, team, number of first downs, result
-	print "Drive {0} - Team {1} - First Downs {2} - Result {3}\n".format(drive.drive_num, drive.team, drive.first_downs, drive.result)
+	print_drive_info(drive)
+
+print "\nFilter & Print Drives with 5 or more Plays"
+for drive in g.drives.filter(play_cnt__ge=5):
+	print_drive_info(drive)
+
+print "\nFilter & Print Drives Resulting in a Punt"
+for drive in g.drives.filter(result="Punt"):
+	print_drive_info(drive)
+
+print "\nFilter & Print Drives with 20 or less Yards"
+for drive in g.drives.filter(total_yds__le=20):
+	print_drive_info(drive)
+
+print "\nFilter & Print Drives where the Defense has more Penalty Yards than the Offense"
+for drive in g.drives.filter(penalty_yds__gt=0):
+	print_drive_info(drive)
+
+print "\nFilter & Print Drives where the Offense has more Penalty Yards than the Defense"
+for drive in g.drives.filter(penalty_yds__lt=0):
+	print_drive_info(drive)
 ```
