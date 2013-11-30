@@ -1,5 +1,6 @@
 # Table of Contents
 [Create a CSV file with all games in the 2013 Regular season](#create-a-csv-file-with-all-games-in-the-2013-regular-season)  
+[Basic Graphing using matplotlib](#basic-graphing-using-matplotlib)
 
 # Create a CSV file with all games in the 2013 Regular season
 
