@@ -273,3 +273,34 @@ plt.ylim([0, max(arr_tds) + 1])
 # Save our chart to a new PNG file. The higher the dpi value, the larger the image
 savefig('EJ Manuel 2013 TDs.png',dpi=72)
 ```
+
+# Print out the Average Points For and Points Against for a Team in the 2013 Regular season
+
+```
+import nflgame
+
+# We want the games Buffalo played in 2013
+team_to_check = 'BUF'
+
+# Create a list to store each score
+game_scores_for = []
+game_scores_against = []
+
+# Get the games Buffalo played in the 2013 Regular Season
+games = nflgame.games_gen(2013, home=team_to_check, away=team_to_check, kind='REG')
+
+# Iterate through the games
+for g in games:
+	# If Buffalo was home, add the score_home to the points for list and the score_away to the points against list
+	if g.home == team_to_check:
+		game_scores_for.append(g.score_home)
+		game_scores_against.append(g.score_away)
+	# If Buffalo was away, add the score_away to the points for list and the score_home to the points against list
+	else:
+		game_scores_for.append(g.score_away)
+		game_scores_against.append(g.score_home)
+
+# Print our the sum of our values divided by the number of values. Cast to a float to get decimal points
+print team_to_check, "has averaged", sum(game_scores_for)/float(len(game_scores_for)), "points scored per game in 2013"
+print team_to_check, "has averaged", sum(game_scores_against)/float(len(game_scores_against)), "points against per game in 2013"
+```
