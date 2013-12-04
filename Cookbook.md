@@ -91,6 +91,21 @@ for p in players.sort('receiving_tar').limit(50):
     print p, p.receiving_tar
 ```
 
+# List the top 50 targeted Receivers during current season (alternate)
+
+```
+import nflgame
+
+year, current_week = nflgame.live.current_year_and_week()
+weeks = [x for x in range(1, current_week+1)]
+
+games = nflgame.games(year, weeks)
+players = nflgame.combine(games, plays=True)
+
+for p in players.sort('receiving_tar').limit(50):
+    print p, p.receiving_tar
+```
+
 # Calculate Third Down Conversion Rate for Week 1 games in 2013
 
 This is spawned from Issue 36 - https://github.com/BurntSushi/nflgame/issues/36 for more details
