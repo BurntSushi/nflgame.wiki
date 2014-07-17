@@ -23,6 +23,8 @@
 
 [Filtering Drives on Possession Time](https://github.com/BurntSushi/nflgame/wiki/Cookbook#filtering-drives-on-possession-time)
 
+[Filtering Drives on Field Position](https://github.com/BurntSushi/nflgame/wiki/Cookbook#filtering-drives-on-field-position)
+
 # Create a CSV file with all games in the 2013 Regular season
 
 ```
@@ -347,5 +349,33 @@ for game in games:
 	#Filter drives less than or equal to 0:30
 	postime = nflgame.game.PossessionTime('0:30')
 	for drive in game.drives.filter(pos_time__le=postime):
+		print_drive_info(drive)
+```
+
+
+# Filtering Drives on Field Position 
+```
+import nflgame
+
+def print_drive_info(drive):
+	print "Drive {0} - Team {1} - First Downs {2} - Result {3} - Total Yds {4} - Penalty Yds {5} - Play Count {6} - Possession Time {7} ({8} seconds) - From {9} Until {10}".format(drive.drive_num, drive.team, drive.first_downs, drive.result, drive.total_yds, drive.penalty_yds, drive.play_cnt, drive.pos_time, drive.pos_time.total_seconds(), drive.field_start, drive.field_end)
+
+#Get all games from week 1 of 2013
+games = nflgame.games(year=2013, week=1)
+print "Drives Starting inside Opponent's 30 Yard Line"
+for game in games:
+	# Make a FieldPosition object using the opponent's 30 yard line
+	pos = nflgame.game.FieldPosition(game.away, "{0} 30".format(game.home))
+	#Filter drives greater than or equal to 4:00
+	for drive in game.drives.filter(field_start__ge=pos):
+		print_drive_info(drive)
+
+
+print "Drives Starting inside Team's 5 Yard Line"
+for game in games:
+	# Make a FieldPosition object using the team's 5 yard line
+	pos = nflgame.game.FieldPosition(game.home, "{0} 5".format(game.home))
+	#Filter drives greater than or equal to 4:00
+	for drive in game.drives.filter(field_start__le=pos):
 		print_drive_info(drive)
 ```
