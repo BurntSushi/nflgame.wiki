@@ -21,7 +21,7 @@
 
 [Print out a Team's Average Points For and Points Against in the 2013 Regular Season](https://github.com/BurntSushi/nflgame/wiki/Cookbook#print-out-the-average-points-for-and-points-against-for-a-team-in-the-2013-regular-season)
 
-[Filtering Drives on Possession Time](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#basic-graphing-using-matplotlib)
+[Filtering Drives on Possession Time](https://github.com/BurntSushi/nflgame/wiki/Cookbook#filtering-drives-on-possession-time)
 
 # Create a CSV file with all games in the 2013 Regular season
 
