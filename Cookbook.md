@@ -21,6 +21,8 @@
 
 [Print out a Team's Average Points For and Points Against in the 2013 Regular Season](https://github.com/BurntSushi/nflgame/wiki/Cookbook#print-out-the-average-points-for-and-points-against-for-a-team-in-the-2013-regular-season)
 
+[Filtering Drives on Possession Time](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#basic-graphing-using-matplotlib)
+
 # Create a CSV file with all games in the 2013 Regular season
 
 ```
@@ -320,4 +322,30 @@ for g in games:
 # Print our the sum of our values divided by the number of values. Cast to a float to get decimal points
 print team_to_check, "has averaged", sum(game_scores_for)/float(len(game_scores_for)), "points scored per game in 2013"
 print team_to_check, "has averaged", sum(game_scores_against)/float(len(game_scores_against)), "points against per game in 2013"
+```
+
+
+# Filtering Drives on Possession Time 
+```
+import nflgame
+
+def print_drive_info(drive):
+	print "Drive {0} - Team {1} - First Downs {2} - Result {3} - Total Yds {4} - Penalty Yds {5} - Play Count {6} - Possession Time {7} ({8} seconds) - From {9} Until {10}".format(drive.drive_num, drive.team, drive.first_downs, drive.result, drive.total_yds, drive.penalty_yds, drive.play_cnt, drive.pos_time, drive.pos_time.total_seconds(), drive.field_start, drive.field_end)
+
+#Get all games from week 1 of 2013
+games = nflgame.games(2013, week=1)
+print "Drives Longer than 4:00 during Week 1"
+for game in games:
+	postime = nflgame.game.PossessionTime('4:00')
+	#Filter drives greater than or equal to 4:00
+	for drive in game.drives.filter(pos_time__ge=postime):
+		print_drive_info(drive)
+
+
+print "Drives Shorter than 0:30 during Week 1"
+for game in games:
+	#Filter drives less than or equal to 0:30
+	postime = nflgame.game.PossessionTime('0:30')
+	for drive in game.drives.filter(pos_time__le=postime):
+		print_drive_info(drive)
 ```
