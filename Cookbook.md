@@ -25,6 +25,8 @@
 
 [Filtering Drives on Field Position](https://github.com/BurntSushi/nflgame/wiki/Cookbook#filtering-drives-on-field-position)
 
+[Filtering Drives on Game Clock](https://github.com/BurntSushi/nflgame/wiki/Cookbook#filtering-drives-on-game-clock)
+
 # Create a CSV file with all games in the 2013 Regular season
 
 ```
@@ -377,5 +379,32 @@ for game in games:
 	pos = nflgame.game.FieldPosition(game.home, "{0} 5".format(game.home))
 	#Filter drives greater than or equal to 4:00
 	for drive in game.drives.filter(field_start__le=pos):
+		print_drive_info(drive)
+```
+
+# Filtering Drives on Game Clock
+```
+import nflgame
+
+def print_drive_info(drive):
+	print "Drive {0} - Team {1} - First Downs {2} - Result {3} - Total Yds {4} - Penalty Yds {5} - Play Count {6} - Possession Time {7} ({8} seconds) - From {9} Until {10}".format(drive.drive_num, drive.team, drive.first_downs, drive.result, drive.total_yds, drive.penalty_yds, drive.play_cnt, drive.pos_time, drive.pos_time.total_seconds(), drive.field_start, drive.field_end)
+
+#Get all games from week 1 of 2013
+games = nflgame.games(year=2013, week=1)
+print "Drives Starting After 5 Minutes Left of the 4th Quarter"
+for game in games:
+	# Make a GameClock object using the 4 quarter and 5 minutes left
+	clock = nflgame.game.GameClock(4, '5:00')
+	#Filter drives greater than or equal to 4:00
+	for drive in game.drives.filter(time_start__ge=clock):
+		print_drive_info(drive)
+
+
+print "Drives Starting Within 1 Minute of the 1st Quarter"
+for game in games:
+	# Make a GameClock object using the 1 quarter and 14 minutes left
+	clock = nflgame.game.GameClock(1, '14:00')
+	#Filter drives greater than or equal to 4:00
+	for drive in game.drives.filter(time_start__le=clock):
 		print_drive_info(drive)
 ```
