@@ -3,7 +3,7 @@
 * [Android Installation Tutorial](https://github.com/BurntSushi/nflgame/wiki/Android-Installation-Tutorial)
 * [Getting live statistics at regular intervals](https://github.com/BurntSushi/nflgame/wiki/Getting-live-statistics-at-regular-intervals)
 * [Sending text message alerts using Google Voice](https://github.com/BurntSushi/nflgame/wiki/Sending-text-message-alerts-using-Google-Voice)
-* [nflgame API documentation](http://burntsushi.net/doc/nflgame/)
+* [nflgame API documentation](http://pdoc.burntsushi.net/nflgame)
 * [nflgame stat types](https://github.com/BurntSushi/nflgame/wiki/Stat-types)
 * [Get help](https://github.com/BurntSushi/nflgame/issues)
 * [Cookbook with Various Examples](https://github.com/BurntSushi/nflgame/wiki/Cookbook)
