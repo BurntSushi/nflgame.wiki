@@ -1,0 +1,9 @@
+nflgame opens up a world of possibilities with the robust football data it provides.  
+
+Here are just some of the ways that the community of users have used nflgame over the years.
+
+1. Correlating how players that did well in preseason performed during the regular season (@iliketowel)
+2. Determining how Quarterbacks perform when their 'favorite' receiver is on the field vs. off the field  (@iliketowel)
+3. Determining a player's average fantasy football points scored and standard deviation to find consistent players - [example shown here](http://www.front9technologies.com/draftalyzer-fantasy-football-advice-top-players-2013-season.html) (@front9tech)
+4. Determining the top fantasy football players during Week 1 from the 2009 thru 2013 seasons - [example shown here](http://www.front9technologies.com/draftalyzer-fantasy-football-advice-top-players-week1-2009-2013-seasons.html) (@front9tech)
+5. Determining the top fantasy football rookies from the 2009 thru 2013 seasons to assist in identifying when to draft rookies during the upcoming fantasy football draft - [example shown here](http://www.front9technologies.com/draftalyzer-fantasy-football-top-rookies-2009-2013-seasons.html) (@front9tech)
