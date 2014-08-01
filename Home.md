@@ -8,3 +8,4 @@
 * [Get help](https://github.com/BurntSushi/nflgame/issues)
 * [Cookbook with Various Examples](https://github.com/BurntSushi/nflgame/wiki/Cookbook)
 * [Graphing Stats using matplotlib](https://github.com/BurntSushi/nflgame/wiki/Cookbook#basic-graphing-using-matplotlib)
+* [How do People use nflgame?](https://github.com/BurntSushi/nflgame/wiki/How-do-people-use-nflgame%3F)
