@@ -8,4 +8,4 @@ Here are just some of the ways that the community of users have used nflgame ove
 4. Determining the top fantasy football players during Week 1 from the 2009 thru 2013 seasons - [example shown here](http://www.front9technologies.com/draftalyzer-fantasy-football-advice-top-players-week1-2009-2013-seasons.html) (@front9tech)
 5. Determining the top fantasy football rookies from the 2009 thru 2013 seasons to assist in identifying when to draft rookies during the upcoming fantasy football draft - [example shown here](http://www.front9technologies.com/draftalyzer-fantasy-football-top-rookies-2009-2013-seasons.html) (@front9tech)
 6. As a source of data for a Markov chain analysis tool (https://github.com/bdilday/nflMarkov) (@bdilday).  
-5. Realtime fantasy football league scoring and analysis (http://blackandbrew.net/) (@ochawkeye)
+7. Realtime fantasy football league scoring and analysis (http://blackandbrew.net/) (@ochawkeye)
