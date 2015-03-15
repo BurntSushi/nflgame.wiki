@@ -144,19 +144,31 @@ This is spawned from Issue 48 - https://github.com/BurntSushi/nflgame/issues/48
 ```
 import nflgame
 
-def get_total_sacks(s, w, t):
-	games = nflgame.games_gen(s, w, t, t)
-	plays = nflgame.combine_plays(games)
+def get_total_sacks_given_up(s, w, t):
+    games = nflgame.games_gen(s, w, t, t)
+    plays = nflgame.combine_plays(games)
 
-	sks = 0
-	for p in plays.filter(team=t):
-		if p.defense_sk > 0:
-			sks += 1
-	return sks
+    sks = 0
+    for p in plays.filter(team=t):
+        if p.defense_sk > 0:
+            sks += 1
+    return sks
 
-print get_total_sacks(2013, None, "BAL") 			#Get all sacks by Baltimore in all of 2013
-print get_total_sacks(2013, 7, "BAL")    			#Get all sacks by Baltimore in week 7 of 2013
-print get_total_sacks(2013, [1,2,3,4,5,6,7], "BAL") #Get all sacks by Baltimore in weeks 1 thru 7 of 2013
+
+def get_total_sacks_earned(s, w, t):
+    games = nflgame.games_gen(s, w, t, t)
+    plays = nflgame.combine_plays(games)
+
+    sks = 0
+    for p in plays.filter(team__ne=t):
+        if p.defense_sk > 0:
+            sks += 1
+    return sks
+
+print get_total_sacks_earned(2013, None, "BAL") 			#Get all sacks earned by Baltimore defense in all of 2013
+print get_total_sacks_given_up(2013, None, "BAL") 			#Get all sacks given up by Baltimore offense in all of 2013
+print get_total_sacks_earned(2013, 7, "BAL")    			#Get all sacks by Baltimore in week 7 of 2013
+print get_total_sacks_earned(2013, [1,2,3,4,5,6,7], "BAL") #Get all sacks by Baltimore in weeks 1 thru 7 of 2013
 ```
 
 # Calculate Sack Yardage for a Team
