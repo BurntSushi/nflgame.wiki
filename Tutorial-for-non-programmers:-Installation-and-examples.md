@@ -330,7 +330,7 @@ In this example, we load a player into the aptly named `tom_brady` variable. We
 then print the player's name and a roughly formatted list of all statistics 
 available for the player in this particular game. The formatted statistics are 
 accessed with the `formatted_stats` method, which works on every player. (There 
-is also an `all_stats` method that returns a dictionary of statistics.)
+is also a `stats` attribute reference that returns a dictionary of statistics.)
 
 ## Who scored?
 
