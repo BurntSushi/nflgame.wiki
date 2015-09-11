@@ -27,6 +27,8 @@
 
 [Filtering Drives on Game Clock](https://github.com/BurntSushi/nflgame/wiki/Cookbook#filtering-drives-on-game-clock)
 
+[Find an individual player statistic on a game-by-game or a group of games](https://github.com/BurntSushi/nflgame/wiki/Cookbook#find-an-individual-player-statistic-on-a-game-by-game-or-a-group-of-games)
+
 # Create a CSV file with all games in the 2013 Regular season
 
 ```
@@ -419,4 +421,26 @@ for game in games:
 	#Filter drives greater than or equal to 4:00
 	for drive in game.drives.filter(time_start__le=clock):
 		print_drive_info(drive)
+```
+
+# Find an individual player statistic on a game-by-game or a group of games
+```
+import nflgame
+
+year = 2014
+games = nflgame.games(year, home="PIT", away="PIT")
+bigben = nflgame.find('Ben Roethlisberger')[0]
+# bigben -> Ben Roethlisberger (QB, PIT)
+# bigben.gsis_name -> B.Roethlisberger
+
+for i, game in enumerate(games):
+	if game.players.name(bigben.gsis_name):
+		stats = game.players.name(bigben.gsis_name).passing_yds
+		print 'Game {:2}, Week {:2} - {:4}'.format(
+			i+1, game.schedule['week'], stats)
+
+print '-'*25
+players = nflgame.combine(games)
+print '{:9} Season - {:4}'.format(
+	year, players.name(bigben.gsis_name).passing_yds)
 ```
