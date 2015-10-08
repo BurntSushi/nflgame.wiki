@@ -13,3 +13,4 @@ Here are just some of the ways that the community of users have used nflgame ove
 9. [Box Forecaster](http://pandora.dyndns.biz/boxes/) (@krusta80)
 10. Display scores and schedules on a BBS (bulletin board system). [Sports Stats](http://github.com/kirkman/sports-stats) by @kirkman
 11. Create realtime or ex post facto fantasy team scoring charts, like so:![Fantasy Matchup (NFL Week 1)](http://bit.ly/1OoPlJX)
+12. View histograms of a player's yards per play, spread over the course of a season. Useful for breaking down a running back's yards per carry (YPC) stat, to see the distribution of his touches. ([ypc-graph](https://ypc.herokuapp.com) by @calvinhu)
