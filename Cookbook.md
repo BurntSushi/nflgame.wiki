@@ -1,5 +1,5 @@
 # Table of Contents
-[Create a CSV file with all games in the 2013 Regular season](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#create-a-csv-file-with-all-games-in-the-2013-regular-season)  
+[Create a CSV file with all games in the 2015 Regular season](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#create-a-csv-file-with-all-games-in-the-2015-regular-season)  
 
 [Create a CSV file with all player names and demographics](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#create-a-csv-file-with-all-player-names-and-demographics)
 
