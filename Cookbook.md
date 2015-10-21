@@ -29,21 +29,22 @@
 
 [Find an individual player statistic on a game-by-game or a group of games](https://github.com/BurntSushi/nflgame/wiki/Cookbook#find-an-individual-player-statistic-on-a-game-by-game-or-a-group-of-games)
 
-# Create a CSV file with all games in the 2013 Regular season
+# Create a CSV file with all games in the 2015 Regular season
 
 ```
 import nflgame
-import nflgame.schedule
+import nflgame.sched
 import csv
 
-schedule_games = nflgame.schedule.games
+schedule_games = nflgame.sched.games
 
-with open('2013 Schedule.csv', 'wb') as csvfile:
+with open('2015 Schedule.csv', 'wb') as csvfile:
     schedulewriter = csv.writer(csvfile, delimiter=',')
     schedulewriter.writerow(['Home', 'Away', 'Week', 'Year'])
-    for (y, t, w, h, a), info in schedule_games:
-        if y == 2013 and t=='REG':
-            schedulewriter.writerow([h, a, w, y])       
+    for key in schedule_games:
+        game = schedule_games[key]
+        if game['year'] == 2015 and game['season_type'] == 'REG':
+            schedulewriter.writerow([game['home'], game['away'], game['week'], game['year']])   
 ```
 
 # Create a CSV file with all player names and demographics
