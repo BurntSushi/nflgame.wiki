@@ -83,14 +83,12 @@ called something like "Python2.7". Remember that, because we're going to use a
 program in that Python2.7 folder in a bit. Python is now installed on your 
 system.
 
-Now all you have to do is install nflgame. Download the "MS Windows installer" 
-file from [nflgame's PyPI page](http://pypi.python.org/pypi/nflgame/). (If it 
-has "linux" in the name, that's OK&mdash;it just means that I made the 
-installer on Linux.)
+The easiest way to install and maintain nflgame is with
+[PIP](https://en.wikipedia.org/wiki/Pip_(package_manager)).  If you are not familiar 
+with this package manager, reference the [install instructions](https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation#pip-install) from the nfldb wiki.
 
-After that's downloaded, run the installer just like you did for Python. Click 
-next through the screens. If there are some errors about keys not being found, 
-that's OK&mdash;just hit OK and click next until it's done.
+Now all you have to do is install nflgame. If PIP is installed properly, this 
+is as simple as `pip install nflgame` from a command prompt.
 
 (**64-bit woes:** Some users have been reporting that this error occurs when 
 installing nflgame with 64-bit versions of Python in Windows: "No Python 
@@ -561,4 +559,3 @@ If you think your Python-fu is up to snuff, check out
 look at what nflgame has to offer.
 
 Have fun!
-
