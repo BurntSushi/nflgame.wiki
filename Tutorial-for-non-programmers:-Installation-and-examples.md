@@ -12,7 +12,7 @@ export all of the data to Excel where you might be more comfortable.
 
 # Teaser
 
-Quick, who lead the league in rushing between weeks 10 and 14 of the 2010 
+Quick, who led the league in rushing between weeks 10 and 14 of the 2010 
 regular season?
 
 I won't make you hunt down the answer. Here's five lines of code that lists the 
