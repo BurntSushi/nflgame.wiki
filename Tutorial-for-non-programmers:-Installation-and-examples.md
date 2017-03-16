@@ -46,7 +46,7 @@ answers&mdash;on your own computer&mdash;to equally arbitrary questions!
 This tutorial is particularly targeted at people with little or no programming 
 experience. Those with programming experience should feel encouraged to skip 
 ahead and skim the examples for how to use nflgame's API. (However, you may 
-find [nflgame's API documentation](http://burntsushi.net/doc/nflgame/) to be 
+find [nflgame's API documentation](http://pdoc.burntsushi.net/nflgame) to be 
 more appropriately condensed.)
 
 If you're a Mac user and need help installing Python and nflgame, please see
@@ -555,7 +555,7 @@ limitless. (Perhaps a well built and open source piece of fantasy football
 software?)
 
 If you think your Python-fu is up to snuff, check out
-[nflgame's API](http://burntsushi.net/doc/nflgame/), which offers a complete 
+[nflgame's API](http://pdoc.burntsushi.net/nflgame), which offers a complete 
 look at what nflgame has to offer.
 
 Have fun!
