@@ -88,7 +88,7 @@ The easiest way to install and maintain nflgame is with
 with this package manager, reference the [install instructions](https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation#pip-install) from the nfldb wiki.
 
 Now all you have to do is install nflgame. If PIP is installed properly, this 
-is as simple as `pip install nflgame` from a command prompt.
+is as simple as `pip install git+https://github.com/BurntSushi/nflgame.git` from a command prompt.
 
 (**64-bit woes:** Some users have been reporting that this error occurs when 
 installing nflgame with 64-bit versions of Python in Windows: "No Python 
