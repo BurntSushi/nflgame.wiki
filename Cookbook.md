@@ -29,8 +29,7 @@
 
 [Find an individual player statistic on a game-by-game or a group of games](https://github.com/BurntSushi/nflgame/wiki/Cookbook#find-an-individual-player-statistic-on-a-game-by-game-or-a-group-of-games)
 
-[# Calculate the Fantasy score of all players for a week]
-(https://github.com/BurntSushi/nflgame/wiki/Cookbook#calculate-the-fantasy-score-of-all-players-for-a-week)
+[Calculate the Fantasy score of all players for a week](https://github.com/BurntSushi/nflgame/wiki/Cookbook#calculate-the-fantasy-score-of-all-players-for-a-week)
 
 # Create a CSV file with all games in the 2015 Regular season
 
