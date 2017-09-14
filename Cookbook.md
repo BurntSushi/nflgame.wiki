@@ -29,6 +29,9 @@
 
 [Find an individual player statistic on a game-by-game or a group of games](https://github.com/BurntSushi/nflgame/wiki/Cookbook#find-an-individual-player-statistic-on-a-game-by-game-or-a-group-of-games)
 
+[# Calculate the Fantasy score of all players for a week]
+(https://github.com/BurntSushi/nflgame/wiki/Cookbook#calculate-the-fantasy-score-of-all-players-for-a-week)
+
 # Create a CSV file with all games in the 2015 Regular season
 
 ```
@@ -444,4 +447,50 @@ print '-'*25
 players = nflgame.combine(games)
 print '{:9} Season - {:4}'.format(
 	year, players.name(bigben.gsis_name).passing_yds)
+```
+
+# Calculate the Fantasy score of all players for a week
+
+A simple script to calculate the fantasy score of all player for a given week.  Adjust the scoring as per your league rules and run the code.  Very useful for projection vs. actual analysis and other fun stuff.
+
+Credit to @Irish1986
+```
+import nflgame
+
+scoring = {
+    # Passing
+    'passing_yds' : lambda x : x*.04,
+    'passing_tds' : lambda x : x*4,
+    'passing_twoptm'  : lambda x : x*2,
+    # Rushing
+    'rushing_yds' : lambda x : x*.1,
+    'rushing_tds' : lambda x : x*6,
+    'kickret_tds' : lambda x : x*6,
+    'rushing_twoptm' : lambda x : x*2,
+    # Receiving
+    'receiving_tds' : lambda x : x*6,
+    'receiving_yds' : lambda x : x*.1,
+    'receiving_rec' : lambda x : x*.5,
+    'receiving_twoptm' : lambda x : x*2,
+    # Kicker
+    'kicking_fgm_yds' : lambda x : (5 if x >= 50 else (4 if x >= 40 else 3)),
+    'kicking_xpmade' : lambda x : x*1,
+    'kicking_xpmissed' : lambda x : x*-1,
+    'kicking_fgmissed' : lambda x : x*-1,
+    # Various
+    'fumbles_lost' : lambda x : x*-2, 
+    'passing_ints' : lambda x : x*-2,
+}
+
+def score_player(player):
+    score = 0
+    for stat in player._stats:
+        if stat in scoring:
+            score += scoring[stat](getattr(player,stat))    
+    return score
+
+players = nflgame.combine_game_stats(nflgame.games(2017, 1))
+for p in players:
+    score = score_player(p)
+    print p.name,p.team,score
 ```
